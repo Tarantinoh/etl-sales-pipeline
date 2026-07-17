@@ -1,0 +1,11 @@
+==================================================
+SALES DATA SUMMARY REPORT
+==================================================
+
+Total Orders: 5,000
+Total Sales: $12,503,519.10
+Total Profit: $2,564,439.83
+Average Profit Margin: $20.56
+Unique Categories: 3
+High Value Orders: 1,250
+Loss Orders: 0
